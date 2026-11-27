@@ -4,7 +4,7 @@ Sou **mestre em Engenharia Elétrica e de Computação**, com forte foco em **En
 
 Tenho interesse em otimização de código, padrões de projeto, metodologias ágeis, segurança da informação dentre outras técnicas e tecnologias.
 
-### 🚀 Habilidades e Tecnologias
+### Habilidades e Tecnologias
 
 Aqui estão algumas das tecnologias e ferramentas que utilizo no meu dia a dia:
 
